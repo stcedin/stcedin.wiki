@@ -2,12 +2,16 @@
 
 Most of my repositories are private, but only because I've not spent time ensuring the contents are suitable for making public.  The contents are associated in the main with my personal course work and self study mini projects.
 
-## Contents
+## Repositories
 
-### Self study training courses
+(https://github.com/stcedin?tab=repositories)
 
 
-#### Udemy  
+
+## Self study training courses
+
+
+### Udemy  
 (https://www.udemy.com/)
 
 | Course | Synopsis | Completion Certificate |
@@ -20,7 +24,7 @@ Most of my repositories are private, but only because I've not spent time ensuri
 | Python PCEP: Certified Entry-Level Python Programmer | [synopsis](https://www.udemy.com/course/python-for-absolute-beginners-codingwithroby/) | [certificate](wiki/python-for-absolute-beginners)
   
   
-#### Cloud Academy  
+### Cloud Academy  
 (https://cloudacademy.com/)
 
 | Course/ Learning Path | Synopsis | Exam Certificate |
