@@ -11,6 +11,6 @@ Most of my repositories are private, but only because I've not spent time ensuri
 | Course | Synopsis | Completion Certificate |
 | --- | --- | --- |
 | Build an app with ASPNET Core and Angular from scratch | [synopsis](https://www.udemy.com/course/build-an-app-with-aspnet-core-and-angular-from-scratch/)| [certificate](Certificates/Udemy/BuildAnAppWithASPNETCoreAndAngularFromScratchCertificate.jpg)|
-| Build an app with ASPNET Core and Angular from scratch | [synopsis](https://www.udemy.com/course/build-an-app-with-aspnet-core-and-angular-from-scratch/)| [certificate]|
+| Build an app with ASPNET Core and Angular from scratch | [synopsis](https://www.udemy.com/course/build-an-app-with-aspnet-core-and-angular-from-scratch/)| [certificate](wiki/Build-an-app-with-ASPNET-Core-and-Angular-from-scratch)|
 
 
