@@ -7,8 +7,9 @@ Most of my repositories are private, but only because I've not spent time ensuri
 ### Self study training courses
 
 
-#### [Udemy](https://www.udemy.com/)
-Certificates are obtained by completing the course (no exam)
+#### Udemy  
+  
+Certificates are obtained by completing the course (no exam) - https://www.udemy.com/
 
 | Course | Synopsis | Completion Certificate |
 | --- | --- | --- |
@@ -20,9 +21,10 @@ Certificates are obtained by completing the course (no exam)
 | Python PCEP: Certified Entry-Level Python Programmer | [synopsis](https://www.udemy.com/course/python-for-absolute-beginners-codingwithroby/) | [certificate](wiki/python-for-absolute-beginners)
 
 
-#### [Cloud Academy](https://cloudacademy.com/)
-Certificates are obtained by passing the end of course exam
-\\
+#### Cloud Academy  
+  
+Certificates are obtained by passing the end of course exam - https://cloudacademy.com/
+
 | Course/ Learning Path | Synopsis | Completion Certificate |
 | --- | --- | --- |
 | Advanced Java Programming | [synopsis](https://cloudacademy.com/course/advanced-java-programming/) | [certificate](wiki/advanced-java-programming) |
