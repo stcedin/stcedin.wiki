@@ -1,1 +1,2 @@
-[FundamentalsOfAWS.pdf](https://github.com/stcedin/stcedin/files/12381382/FundamentalsOfAWS.pdf)
+
+![FundamentalsOfAWS](https://github.com/stcedin/stcedin/assets/16538049/f0dbe4a4-ccf0-4f7c-afb7-ced817f10128)
