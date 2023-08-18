@@ -7,8 +7,10 @@ Most of my repositories are private, but only because I've not spent time ensuri
 ### Course Completion Certificates
 
 #### Udemy
-Build an app with ASPNET Core and Angular from scratch [[course](https://www.udemy.com/course/build-an-app-with-aspnet-core-and-angular-from-scratch/)] [[completion certificate](https://github.com/stcedin/stcedin/blob/main/Certificates/Udemy/BuildAnAppWithASPNETCoreAndAngularFromScratchCertificate.jpg)]
 
-
+| Course | Synopsis | Completion Certificate |
+| --- | --- | --- |
+| Build an app with ASPNET Core and Angular from scratch | [synopsis](https://www.udemy.com/course/build-an-app-with-aspnet-core-and-angular-from-scratch/)| [certificate](Certificates/Udemy/BuildAnAppWithASPNETCoreAndAngularFromScratchCertificate.jpg)|
+| Build an app with ASPNET Core and Angular from scratch | [synopsis](https://www.udemy.com/course/build-an-app-with-aspnet-core-and-angular-from-scratch/)| [certificate](https://github.com/stcedin/stcedin/blob/main/Certificates/Udemy/BuildAnAppWithASPNETCoreAndAngularFromScratchCertificate.jpg)|
 
 
