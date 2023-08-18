@@ -11,6 +11,8 @@ Most of my repositories are private, but only because I've not spent time ensuri
 | Course | Synopsis | Completion Certificate |
 | --- | --- | --- |
 | Build an app with ASPNET Core and Angular from scratch | [synopsis](https://www.udemy.com/course/build-an-app-with-aspnet-core-and-angular-from-scratch/)| [certificate](wiki/Build-an-app-with-ASPNET-Core-and-Angular-from-scratch)|
-| Build an app with ASPNET Core and Angular from scratch | [synopsis](https://www.udemy.com/course/build-an-app-with-aspnet-core-and-angular-from-scratch/)| [certificate](wiki/certificate/Build-an-app-with-ASPNET-Core-and-Angular-from-scratch)|
-
+| The Modern JavaScript Bootcamp | [synopsis](https://www.udemy.com/course/modern-javascript/)| [certificate](wiki/The-Modern-JavaScript-Bootcamp)|
+| Full Stack: Angular and Java Spring Boot E-Commerce Website | [synopsis](https://www.udemy.com/course/full-stack-angular-spring-boot-tutorial/) | [certificate](wiki/full-stack-angular-spring-boot-tutorial)|  
+| Spring Boot 3, Spring 6 & Hibernate for Beginners | [synposis](https://www.udemy.com/course/spring-hibernate-tutorial/) | [certificate](wiki/spring-hibernate-tutorial)
+| The Complete Node.js Developer Course | [synopsis](https://www.udemy.com/course/the-complete-nodejs-developer-course-2/) | [certificate](wiki/the-complete-nodejs-developer-course)
 
