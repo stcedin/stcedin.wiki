@@ -5,11 +5,11 @@ Most of my repositories are private, but only because I've not spent time ensuri
 ## Contents
 
 ### Self study training courses
-\\
-\\
+
+
 #### [Udemy](https://www.udemy.com/)
 Certificates are obtained by completing the course (no exam)
-\\
+
 | Course | Synopsis | Completion Certificate |
 | --- | --- | --- |
 | Spring Boot 3, Spring 6 & Hibernate for Beginners | [synposis](https://www.udemy.com/course/spring-hibernate-tutorial/) | [certificate](wiki/spring-hibernate-tutorial)
@@ -18,8 +18,8 @@ Certificates are obtained by completing the course (no exam)
 | Build an app with ASPNET Core and Angular from scratch | [synopsis](https://www.udemy.com/course/build-an-app-with-aspnet-core-and-angular-from-scratch/)| [certificate](wiki/Build-an-app-with-ASPNET-Core-and-Angular-from-scratch)|
 | Full Stack: Angular and Java Spring Boot E-Commerce Website | [synopsis](https://www.udemy.com/course/full-stack-angular-spring-boot-tutorial/) | [certificate](wiki/full-stack-angular-spring-boot-tutorial)|  
 | Python PCEP: Certified Entry-Level Python Programmer | [synopsis](https://www.udemy.com/course/python-for-absolute-beginners-codingwithroby/) | [certificate](wiki/python-for-absolute-beginners)
-\\
-\\
+
+
 #### [Cloud Academy](https://cloudacademy.com/)
 Certificates are obtained by passing the end of course exam
 \\
