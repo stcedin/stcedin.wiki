@@ -16,7 +16,7 @@ Most of my repositories are private, but only because I've not spent time ensuri
 
 | Course | Synopsis | Completion Certificate |
 | --- | --- | --- |
-| Spring Boot 3, Spring 6 & Hibernate for Beginners | [synposis](https://www.udemy.com/course/spring-hibernate-tutorial/) | [certificate](wiki/spring-hibernate-tutorial)
+| Spring & Hibernate for Beginners (includes Spring Boot) | [synposis](https://www.udemy.com/course/spring-hibernate-tutorial/) | [certificate](wiki/spring-hibernate-tutorial)
 | The Modern JavaScript Bootcamp | [synopsis](https://www.udemy.com/course/modern-javascript/)| [certificate](wiki/The-Modern-JavaScript-Bootcamp)|
 | The Complete Node.js Developer Course | [synopsis](https://www.udemy.com/course/the-complete-nodejs-developer-course-2/) | [certificate](wiki/the-complete-nodejs-developer-course)
 | Build an app with ASPNET Core and Angular from scratch | [synopsis](https://www.udemy.com/course/build-an-app-with-aspnet-core-and-angular-from-scratch/)| [certificate](wiki/Build-an-app-with-ASPNET-Core-and-Angular-from-scratch)|
