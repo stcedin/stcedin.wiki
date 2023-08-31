@@ -1,11 +1,15 @@
 # Welcome to the wiki associated with my GitLab account.
 
-Most of my repositories are private, but only because I've not spent time ensuring the contents are suitable for making public.  The contents are associated in the main with my personal course work and self study mini projects.
+I am a senior software developer based in Edinburgh working with Java and C# building SOA business services or APIs. My core commercial experience is with building services on a proprietary infrastructure, but I've also worked with REST services on JBoss.
+
+My desire is to develop my skillset into Spring Boot and/or .Net Entity Framework to continue to develop backend services. Cloud hosting also interests me. 
+
+Most of therepositories associated with this account are private, but only because I've not spent time ensuring the contents are suitable for making public.  The contents are associated in the main with my personal course work and self study mini projects.
+
 
 ## Repositories
 
 (https://github.com/stcedin?tab=repositories)
-
 
 
 ## Self study training courses
