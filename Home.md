@@ -4,7 +4,7 @@ I am a senior software developer based in Edinburgh working with Java and C# bui
 
 My desire is to develop my skillset into Spring Boot and/or .Net Entity Framework to continue to develop backend services. Cloud hosting also interests me. 
 
-Most of therepositories associated with this account are private, but only because I've not spent time ensuring the contents are suitable for making public.  The contents are associated in the main with my personal course work and self study mini projects.
+Most of the repositories associated with this account are private, but only because I've not spent time ensuring the contents are suitable for making public.  The contents are associated in the main with my personal course work and self study mini projects.
 
 
 ## Repositories
