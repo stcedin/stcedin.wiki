@@ -2,7 +2,7 @@
 
 I am a senior software developer based in Edinburgh working with Java and C# building SOA business services or REST APIs. My core commercial experience is with building services on a proprietary infrastructure hosted on IBM Websphere, but I've also worked with REST services on JBoss using maven builds and open source frameworks.  Continuous Integration and Delivery are at the heart of the way I work. Projects I've worked on have used both agile and waterfall methodologies, scaled from small continuous improvement projects to large scale projects & migrations.
 
-I have worked for nearly 30 years in financial services, focused on pensions and life products.
+I have worked for over 30 years in financial services, focused on pensions and life products.
 
 My desire is to develop my skillset into Spring Boot and/or .Net Entity Framework to continue to develop backend services. Cloud hosting also interests me. 
 
